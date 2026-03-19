@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Lazy">
+
+<template for:each={accounts} for:item="acc">
+
+<div key={acc.Id}>
+    <p>{acc.Name}</p>
+</div>
+
+</template>
+
+
+
+<lightning-button label="load" variant="brand" onclick={loaddata}></lightning-button>
+
+    </lightning-card>
+</template>

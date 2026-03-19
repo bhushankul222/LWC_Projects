@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="With Parameter Property" class="main-card">
+        <div class="input-section">
+            <lightning-input 
+                label="Account Name" 
+                type="text" 
+                placeholder="Enter Account Name" 
+                onkeyup={m1}>
+            </lightning-input>
+        </div>
+
+        <template if:true={accData}>
+            <div class="record-grid">
+                <template for:each={accData} for:item="acc">
+                    <div key={acc.Id} class="record-card">
+                        <p><strong>Name:</strong> {acc.Name}</p>
+                        <p><strong>Phone:</strong> {acc.Phone}</p>
+                        <p><strong>Rating:</strong> {acc.Rating}</p>
+                        <p><strong>Industry:</strong> {acc.Industry}</p>
+                    </div>
+                </template>
+            </div>
+        </template>
+
+        <template if:true={errors}>
+            <p class="error-message">Error: {errors}</p>
+        </template>
+    </lightning-card>
+</template>

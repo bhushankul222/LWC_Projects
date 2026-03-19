@@ -1,0 +1,27 @@
+<template>
+    <div class="center">
+        <lightning-card title="Ksoft Calculator" class="calc-card">
+
+            <lightning-input class="small-input" 
+                label="Enter the first number" 
+                type="number" 
+                onkeyup={m1}>
+            </lightning-input>
+
+            <lightning-input class="small-input" 
+                label="Enter the Second number" 
+                type="number" 
+                onkeyup={m2}>
+            </lightning-input>    
+
+            <p class="result">Result = {result}</p>
+
+            <div class="btn-group">
+                <lightning-button variant="destructive" label="Addition" onclick={add}></lightning-button>
+                <lightning-button variant="brand" label="Multiplication" onclick={mul}></lightning-button>
+                <lightning-button variant="success" label="Division" onclick={div}></lightning-button>
+                <lightning-button variant="neutral" label="Subtraction" onclick={sub}></lightning-button>
+            </div>
+        </lightning-card>
+    </div>
+</template>

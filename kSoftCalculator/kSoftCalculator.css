@@ -1,0 +1,88 @@
+/* === Center the whole component on screen === */
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* full screen height */
+}
+
+/* === Calculator Card Styling (3D Border + Shadow) === */
+.calc-card {
+    width: 500px;
+    text-align: center;
+    padding: 25px;
+
+    /* 3D Gradient Border */
+    border: 4px solid transparent;
+    border-radius: 15px;
+    background: linear-gradient(white, white) padding-box,
+                linear-gradient(135deg, #0070d2, #00c6ff) border-box;
+
+    /* 3D Shadow Effect */
+    box-shadow: 0 8px 20px rgba(0, 112, 210, 0.5),
+                0 4px 10px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.2s ease-in-out, 
+                box-shadow 0.2s ease-in-out;
+}
+
+/* === Hover effect for interactive 3D feel === */
+.calc-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 112, 210, 0.6),
+                0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* === Input field compact design === */
+.small-input {
+    max-width: 250px;   /* make input smaller */
+    margin: 10px auto;  /* center input */
+    display: block;
+}
+
+.small-input input {
+    height: 28px;                   /* reduce height */
+    font-size: 14px;
+    border: none;                   /* remove Salesforce box border */
+    border-bottom: 2px solid #0070d2; /* thin blue line */
+    border-radius: 0;
+    background: transparent;
+    padding: 4px;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 2px 5px rgba(0, 112, 210, 0.3); /* subtle 3D shadow */
+}
+
+/* === On focus → stronger 3D effect === */
+.small-input input:focus {
+    outline: none;
+    border-bottom: 2px solid #00c6ff; /* gradient-like glow */
+    box-shadow: 0 4px 12px rgba(0, 198, 255, 0.6);
+    transform: translateY(-2px); /* lift effect */
+}
+
+/* === Result text styling === */
+.result {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* === Button group spacing === */
+.btn-group lightning-button {
+    margin: 5px;
+}
+
+/* === Center lightning-card title === */
+.calc-card .slds-card__header-title {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* Optional: remove the card icon */
+.calc-card .slds-card__header-icon {
+    display: none;
+}

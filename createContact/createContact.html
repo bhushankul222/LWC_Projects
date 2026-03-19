@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Create Contact Componenet">
+
+<lightning-input label="First Name" value={firstNamePro} type="text" onkeyup={firstName}></lightning-input>
+<lightning-input label="Last Name" value={lastNamePro} type="text" onkeyup={lastName}></lightning-input>
+<lightning-input label="Phone" value={phonePro} type="text" onkeyup={phoneNumber}></lightning-input>
+<lightning-input label="Email" value={emailPro} type="text" onkeyup={emailAddress}></lightning-input>
+
+<lightning-button label="save" variant="success" onclick={saveRecord}></lightning-button>
+<lightning-button label="Reset" variant="destructive" onclick={restData}></lightning-button>
+
+<template if:true={isLoading}>
+<div>
+    <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+</div>
+</template>
+    </lightning-card>
+</template>

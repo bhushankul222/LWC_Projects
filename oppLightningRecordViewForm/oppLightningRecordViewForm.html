@@ -1,0 +1,34 @@
+<template>
+    <lightning-card title="Lightning Records View Form">
+        <lightning-record-view-form 
+            record-id={recordId}
+            object-api-name={objectApiName}>
+            
+
+         
+
+
+
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col">
+                <span>
+
+                    <lightning-output-field field-name="Name"></lightning-output-field>
+                    <lightning-output-field field-name="StageName"></lightning-output-field>
+                    <lightning-output-field field-name="AccountId"></lightning-output-field>
+                </span>
+                </div>
+
+                <div class="slds-col">
+                <span>
+                    <lightning-output-field field-name="Probability"></lightning-output-field>
+            <lightning-output-field field-name="CloseDate"></lightning-output-field>
+            <lightning-output-field field-name="Amount"></lightning-output-field>
+                </span>
+                </div>
+                
+                </div>
+        
+        </lightning-record-view-form>
+    </lightning-card>
+</template>

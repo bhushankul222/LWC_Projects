@@ -1,0 +1,13 @@
+<!-- lazyLoadingSimple.html -->
+<template>
+    <lightning-card title="Simple Lazy Loading Example" icon-name="standard:account">
+        <template for:each={accounts} for:item="acc">
+            <p key={acc.Id}>{acc.Name}</p>
+        </template>
+
+        <lightning-button 
+            label="Load More" 
+            onclick={handleLoadMore}>
+        </lightning-button>
+    </lightning-card>
+</template>

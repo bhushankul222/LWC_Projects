@@ -1,0 +1,19 @@
+<template>
+    <template if:true={showModal}>
+        <lightning-modal-header label="Create Task & Child Opportunity"></lightning-modal-header>
+        <lightning-modal-body>
+            <lightning-combobox
+                name="status"
+                label="Select Task Status"
+                placeholder="Select a status"
+                options={picklistValues}
+                value={selectedStatus}
+                onchange={handleStatusChange}>
+            </lightning-combobox>
+        </lightning-modal-body>
+        <lightning-modal-footer>
+            <lightning-button variant="neutral" label="Cancel" onclick={closeModal}></lightning-button>
+            <lightning-button variant="brand" label="Create" onclick={handleSubmit}></lightning-button>
+        </lightning-modal-footer>
+    </template>
+</template>

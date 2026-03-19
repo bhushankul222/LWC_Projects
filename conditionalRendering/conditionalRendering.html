@@ -1,0 +1,24 @@
+<template>
+<lightning-card title="Conditional Rendering">
+<p>Ksoft Education</p>
+<p>Nagpur</p>
+<p>Duration : {Duration} Month</p>
+<p>Course Name : {CourseName}</p>
+<p>Show all details >======</p>
+<lightning-button label="Show details" variant="brand" onclick={m1}></lightning-button>
+<lightning-button label="Hide details" variant="brand" onclick={m2}></lightning-button>
+<templat if:true={Showdetails}>
+<ol>
+    <li>Admin</li>
+    <li>LWC</li>
+    <li>Trigger</li>
+    <li>Apex</li>
+</ol>
+
+</templat>
+
+
+
+
+</lightning-card>
+</template>

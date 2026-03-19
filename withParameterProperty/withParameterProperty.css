@@ -1,0 +1,47 @@
+.main-card {
+    margin: 20px;
+    padding: 16px;
+}
+
+/* Input spacing */
+.input-section {
+    margin-bottom: 20px;
+}
+
+/* Record grid with light blue background */
+.record-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    background-color: #3693f1; /* light blue background */
+    padding: 16px;
+    border-radius: 10px;
+}
+
+/* Each record card styling */
+.record-card {
+    border: 1px solid #cfd8dc;
+    border-radius: 10px;
+    background-color: #dedef0; /* white cards for contrast */
+    padding: 16px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.record-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.record-card p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Error message */
+.error-message {
+    color: #d32f2f;
+    font-weight: 600;
+    margin-top: 10px;
+}

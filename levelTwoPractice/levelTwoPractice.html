@@ -1,0 +1,68 @@
+<template>
+    <lightning-card title="Practice">
+
+        <lightning-button label="Go to Account Record" onclick={handleNavigate}></lightning-button>
+
+
+        <!-- Input for number of records -->
+        <lightning-input 
+            label="Enter number of records" 
+            type="number" 
+            onkeyup={showAccounts}>
+        </lightning-input>
+
+        <!-- Button to fetch records -->
+        <lightning-button 
+            label="Show" 
+            variant="brand" 
+            onclick={showAllData}
+            disabled={isDisabled}>
+        </lightning-button>
+
+
+       
+        <!-- 
+        <template if:true={accNewData}>
+            <template for:each={accNewData} for:item="acc">
+                <div key={acc.Id}>
+                    <p>Name = {acc.Name} | Phone = {acc.Phone}</p>
+                </div>
+            </template>
+        </template>
+           -->
+
+           
+        <template if:true={accNewData}>
+            <lightning-datatable
+            key-field="Id"
+            data={accNewData}
+            columns={columns}
+        ></lightning-datatable>
+        </template>
+
+        <template if:true={isLoading}>
+            <div class="spinner-container">
+                <lightning-spinner alternative-text="Loading..." size="medium"></lightning-spinner>
+            </div>
+        </template>
+
+        <p>**********************************************************************</p>
+
+        <!-- Input for account name -->
+        <lightning-input 
+            label="Enter Account Name" 
+            type="text" 
+            onkeyup={m1}>
+        </lightning-input>
+
+        <!-- Display records from methods1 -->
+        <template if:true={accData}>
+            <template for:each={accData} for:item="acc">
+                <div key={acc.Id}>
+                    <p>Account Name = {acc.Name} | Phone = {acc.Phone}</p>
+                </div>
+            </template>
+        </template>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,63 @@
+<template>
+
+<lightning-card title = "Practice">
+
+
+
+
+<lightning-record-view-form
+record-id={recordId}
+object-api-name={objectApiName}>
+<lightning-output-field field-name={Name}></lightning-output-field>
+<lightning-output-field field-name="Phone"></lightning-output-field>
+<lightning-output-field field-name="Rating"></lightning-output-field>
+<lightning-output-field field-name="Industry"></lightning-output-field>
+
+</lightning-record-view-form>
+
+
+
+
+
+
+<p>Name= {Name}</p>
+<p>City = {City}</p>
+<p>College = {College}</p>
+
+<lightning-button label="show Detaisl >>>>>>" variant = "success" onclick = {m3}>    </lightning-button>
+<Template if:true = {showDetails} >
+
+        <p>sckufgafafgfgfcgfcgfcgfca  acch</p>
+        <p>sckufgafafgfgfcgfcgfcgfca  acch</p>
+    
+        <lightning-button label="Hide Detaisl >>>>>>" variant = "success" onclick = {m4}>    </lightning-button>
+</Template>
+
+
+<lightning-input label="enter num1" type = "integer" onkeyup={m5}></lightning-input>
+<lightning-input label="enter num2" type = "integer" onkeyup={m6}></lightning-input>
+<lightning-button label="Add" variant="success" onclick={addition}></lightning-button>
+<p>Result = {result}</p>
+
+
+<template for:each={StudentName} for:item="std">
+<div key={std}>
+<p>{std}</p>
+
+
+</div>
+
+
+</template>
+
+
+
+<lightning-input label="enter value" type="text" onkeyup= {p1}></lightning-input>
+<p>Detail ={detail}</p>
+
+
+<lightning-input label="enter value" type="text" onkeyup= {p2}></lightning-input>
+<p>stdInfor ={stdInfo.college}</p>
+
+</lightning-card>
+</template>

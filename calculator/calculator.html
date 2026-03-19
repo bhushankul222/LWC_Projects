@@ -1,0 +1,32 @@
+<template>
+    <lightning-card title="Expense Splitter">
+        <div class="slds-p-around_medium">
+            <lightning-input 
+                type="number" 
+                label="Total Expense" 
+                value={totalExpense} 
+                onchange={handleExpenseChange}>
+            </lightning-input>
+
+            <lightning-input 
+                type="number" 
+                label="Number of People" 
+                value={numberOfPeople} 
+                onchange={handlePeopleChange}>
+            </lightning-input>
+
+            <lightning-button 
+                label="Calculate" 
+                variant="brand" 
+                class="slds-m-top_medium"
+                onclick={calculateSplit}>
+            </lightning-button>
+
+            <template if:true={perPersonExpense}>
+                <p class="slds-m-top_medium">
+                    💰 Each person should pay: <strong>${perPersonExpense}</strong>
+                </p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

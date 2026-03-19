@@ -1,0 +1,34 @@
+<template>
+    <lightning-card title="Glass Calculator" icon-name="utility:calculator">
+        <div class="calculator">
+            
+            <!-- Display -->
+            <div class="display">{currentValue}</div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <button class="clear" onclick={clear}>C</button>
+                <button onclick={appendValue} data-value="/">÷</button>
+                <button onclick={appendValue} data-value="*">×</button>
+                <button onclick={appendValue} data-value="-">−</button>
+
+                <button onclick={appendValue} data-value="7">7</button>
+                <button onclick={appendValue} data-value="8">8</button>
+                <button onclick={appendValue} data-value="9">9</button>
+                <button onclick={appendValue} data-value="+">+</button>
+
+                <button onclick={appendValue} data-value="4">4</button>
+                <button onclick={appendValue} data-value="5">5</button>
+                <button onclick={appendValue} data-value="6">6</button>
+                <button class="equal" rowspan="2" onclick={calculate}>=</button>
+
+                <button onclick={appendValue} data-value="1">1</button>
+                <button onclick={appendValue} data-value="2">2</button>
+                <button onclick={appendValue} data-value="3">3</button>
+
+                <button class="zero" onclick={appendValue} data-value="0">0</button>
+                <button onclick={appendValue} data-value=".">.</button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

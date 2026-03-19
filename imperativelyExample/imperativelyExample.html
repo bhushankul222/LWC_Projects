@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title="Fetch Accounts">
+        <lightning-input 
+            label="Enter number of records" 
+            type="number" 
+            onchange={acceptRecords}>
+        </lightning-input>
+
+        <lightning-button 
+            label="Get Records" 
+            variant="brand" 
+            onclick={showData}
+            disabled={isButtonDisabled}>
+        </lightning-button>
+
+        <!---
+        <template if:true={accData}>
+            <template for:each={accData} for:item="acc">
+                <div key={acc.Id}>
+                    <p>
+                        Name: {acc.Name} | 
+                        Phone: {acc.Phone} | 
+                        Industry: {acc.Industry} | 
+                        Rating: {acc.Rating}
+                    </p>
+                </div>
+            </template>
+        </template>
+
+        <template if:true={errors}>
+            <p style="color:red;">Error: {errors.body.message}</p>
+        </template>
+
+        -->
+<template if:true={accData}>
+        <lightning-datatable 
+        key-field = "Id"
+        data ={accData}
+        columns ={columns}>
+    </lightning-datatable>
+    
+</template>
+    </lightning-card>
+</template>

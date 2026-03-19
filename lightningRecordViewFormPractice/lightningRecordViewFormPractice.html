@@ -1,0 +1,29 @@
+<template>
+    
+
+    <lightning-card title = "Lightning Record View Form">
+
+
+
+        <lightning-button label="Success" variant="success" onclick={showSuccessEvt}></lightning-button>
+        <lightning-button label="info" variant="Destructive" onclick={showInfoEvt}></lightning-button>
+        <lightning-button label="error" variant="Brand" onclick={showErrorEvt}></lightning-button>
+        <lightning-button label="warning" variant="neutral" onclick={ShowWarningEvt}></lightning-button>
+        
+
+
+
+
+        <lightning-record-view-form
+        record-id={recordId}
+        object-api-name={objectApiName}>
+        <lightning-output-field field-name="Name"></lightning-output-field>
+        <lightning-output-field field-name="Phone"></lightning-output-field>
+        <lightning-output-field field-name="Rating"></lightning-output-field>
+        <lightning-output-field field-name="Industry"></lightning-output-field>
+        
+        </lightning-record-view-form>
+
+        
+    </lightning-card>
+</template>

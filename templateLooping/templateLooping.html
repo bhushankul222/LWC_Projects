@@ -1,0 +1,22 @@
+<template>
+    
+        <lightning-card title="Student List">
+            
+                <lightning-button 
+                    label="Show Details" 
+                    variant="brand" 
+                    onclick={m1}>
+                </lightning-button>
+
+                <template if:true={showdetails}>
+                    <ul class="slds-list_dotted">
+                        <template for:each={StudentList} for:item="student">
+                            <li key={student}>{student}</li>
+                        </template>
+                    </ul>
+                    
+                </template>
+           
+        </lightning-card>
+    
+</template>
